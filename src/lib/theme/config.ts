@@ -27,7 +27,7 @@ export const theme = {
 export const business = {
   name: 'We Buy Your Junk INC',
   tagline: 'Junking for Jesus in Jackson',
-  phone: '(517) 220-6035',
+  phone: '517-937-7748',
   email: 'cllarocque@webuyyourjunk.org',
   address: {
     street: '2756 E South St', // Replace with actual
